@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#082b46">
+    <meta name="description"
+        content="BhavishyaMarg career discovery, higher education and scholarship guidance for Classes 9–12.">
+    <title>Career Explorer | BhavishyaMarg</title>
+    <link rel="icon" href="assets/bhavishyamarg-logo.webp" type="image/webp">
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="js/app.js"></script>
+    <script defer src="js/careers-data.js"></script>
+    <script defer src="js/careers.js"></script>
+</head>
+
+<body><a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="header-inner wrap"><a class="brand" href="index.html" aria-label="BhavishyaMarg home"><img
+                    src="assets/bhavishyamarg-logo.webp" alt="BhavishyaMarg — A Pathway Towards Your Future"></a><button
+                class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open navigation">☰</button>
+            <nav class="nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                    href="explore.html">Explore pathways</a><a href="programmes.html">Our programmes</a><a
+                    href="careers.html">Career explorer</a><a href="scholarships.html">Scholarships</a><a
+                    href="updates.html">Admissions & updates</a><a href="about.html">About us</a></nav>
+            <div class="access-tools" aria-label="Reading preferences"><button type="button" data-font="down"
+                    aria-label="Decrease text size">A−</button><button type="button" data-font="up"
+                    aria-label="Increase text size">A+</button></div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="page-intro">
+            <div class="wrap">
+                <p class="eyebrow">DISCOVER · LEARN · EXPLORE</p>
+                <h1>Explore careers without being put in a box.</h1>
+                <p>Browse the career ideas shared by BhavishyaMarg. Learn what the work involves, what you may need to
+                    study and which skills are useful. Your interests can change, and you can explore more than one
+                    path.</p>
+            </div>
+        </section>
+        <section class="section wrap">
+            <div class="section-heading align-left">
+                <p class="eyebrow">AFTER CLASS 10</p>
+                <h2>Courses, training routes and work areas</h2>
+                <p>These options do not all have the same entry level. Some are courses, some are occupations and some
+                    need further training.</p>
+            </div>
+            <div class="filter-row"><input class="search-wide" id="c10-search" type="search"
+                    placeholder="Search Class 10 options…"><select id="c10-area" aria-label="Filter Class 10 options">
+                    <option value="">All areas</option>
+                </select></div>
+            <p class="count-line" id="c10-count"></p>
+            <div class="career-grid" id="c10-grid"></div>
+        </section>
+        <section class="section soft-bg">
+            <div class="wrap">
+                <div class="section-heading align-left">
+                    <p class="eyebrow">AFTER INTERMEDIATE · CLASS 12</p>
+                    <h2>Career areas to explore after Class 12</h2>
+                    <p>Some choices require a degree, professional examination, licence, postgraduate study or
+                        recruitment examination after Class 12.</p>
+                </div>
+                <div class="filter-row"><input class="search-wide" id="c12-search" type="search"
+                        placeholder="Search careers after Intermediate…"><select id="c12-area"
+                        aria-label="Filter Class 12 career areas">
+                        <option value="">All areas</option>
+                    </select></div>
+                <p class="count-line" id="c12-count"></p>
+                <div class="career-grid" id="c12-grid"></div>
+                <p class="notice">Career names are kept from the list supplied by the founding team, with spelling
+                    standardised where clear. They are starting points for exploration, not a list of guaranteed
+                    direct-entry courses. For example, MBA, doctor, architect, pilot, teacher and civil services each
+                    have specific later qualifications or selection requirements.</p>
+            </div>
+        </section>
+        <section class="section wrap" id="career-profile-guide">
+            <div class="section-heading align-left">
+                <p class="eyebrow">HOW TO RESEARCH EACH CAREER</p>
+                <h2>What every career profile should help you understand</h2>
+                <p>Career titles can describe jobs, fields of work or longer qualification pathways. Use this checklist
+                    when comparing any option.</p>
+            </div>
+            <div class="update-grid">
+                <article class="update-card">
+                    <h3>Work and education</h3>
+                    <ul>
+                        <li>Career overview: typical work and responsibilities.</li>
+                        <li>Required education: degree, diploma, professional qualification or licence.</li>
+                        <li>Eligibility: subjects, marks and other entry conditions.</li>
+                        <li>Course duration and recognised institutions.</li>
+                    </ul>
+                </article>
+                <article class="update-card">
+                    <h3>Admission and preparation</h3>
+                    <ul>
+                        <li>Relevant entrance examinations and selection process.</li>
+                        <li>Useful academic, technical and personal skills.</li>
+                        <li>Internships, practical training or supervised experience.</li>
+                        <li>Official regulator, university and admission resources.</li>
+                    </ul>
+                </article>
+                <article class="update-card">
+                    <h3>Work and progression</h3>
+                    <ul>
+                        <li>Possible employers, sectors and work settings.</li>
+                        <li>Further study and specialisation options.</li>
+                        <li>Registration or licensing requirements, where applicable.</li>
+                        <li>Different routes for MPC, BiPC, MEC, CEC, HEC and vocational students, where eligible.</li>
+                    </ul>
+                </article>
+            </div>
+            <p class="notice">A stream does not automatically qualify a student for every course in a career area. Check
+                the exact course's current subject, entrance, age and recognition rules. Job titles such as doctor,
+                architect, pilot, lawyer, teacher and civil servant require specific qualifications, licences or
+                selection steps.</p>
+        </section>
+        <section class="section wrap">
+            <div class="tool-card">
+                <p class="eyebrow">A STUDENT-FRIENDLY REMINDER</p>
+                <h2>There is no single perfect career for everyone.</h2>
+                <p>Try asking: What activities make me curious? What problems do I enjoy solving? What kind of work
+                    environment would I like to learn about? Talk with trusted adults and compare real course
+                    requirements before deciding.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <div><img src="assets/bhavishyamarg-logo.webp" alt="BhavishyaMarg" class="footer-logo">
+                <p>A student-led educational and career-guidance initiative for Classes 9–12.</p>
+            </div>
+            <div class="footer-links"><a href="index.html">Home</a><a href="explore.html">Explore</a><a
+                    href="careers.html">Careers</a><a href="scholarships.html">Scholarships</a><a
+                    href="updates.html">Updates</a></div>
+            <p class="footer-note">Information is for awareness. Eligibility, deadlines and admissions change. Always
+                confirm with the official authority before applying.</p>
+            <p class="copyright">© <span id="year"></span> BhavishyaMarg · A Pathway Towards Your Future.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

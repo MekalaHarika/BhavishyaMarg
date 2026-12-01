@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#082b46">
+    <meta name="description"
+        content="BhavishyaMarg helps students in Classes 9–12 explore education pathways, courses, careers and scholarships.">
+    <title>Explore Education Pathways | BhavishyaMarg</title>
+    <link rel="icon" href="assets/bhavishyamarg-logo.webp" type="image/webp">
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="js/data.js"></script>
+    <script defer src="js/app.js"></script>
+</head>
+
+<body><a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="header-inner wrap"><a class="brand" href="index.html" aria-label="BhavishyaMarg home"><img
+                    src="assets/bhavishyamarg-logo.webp" alt="BhavishyaMarg — A Pathway Towards Your Future"></a><button
+                class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Open navigation">☰</button>
+            <nav class="nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                    href="explore.html">Explore pathways</a><a href="programmes.html">Our programmes</a><a
+                    href="careers.html">Career explorer</a><a href="scholarships.html">Scholarships</a><a
+                    href="updates.html">Admissions & updates</a><a href="about.html">About us</a></nav>
+            <div class="access-tools" aria-label="Reading preferences"><button type="button" data-font="down"
+                    aria-label="Decrease text size">A−</button><button type="button" data-font="up"
+                    aria-label="Increase text size">A+</button></div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="page-intro">
+            <div class="wrap">
+                <p class="eyebrow">EXPLORE AT YOUR OWN PACE</p>
+                <h1>There is more than one way forward.</h1>
+                <p>Explore academic studies, technical training, agriculture, creative fields, performing arts and
+                    specialist courses. Compare options and check the entry requirements before making a decision.</p>
+            </div>
+        </section>
+        <section class="section wrap" id="after10">
+            <div class="section-heading align-left">
+                <p class="eyebrow">AFTER CLASS 10</p>
+                <h2>Explore all seven pathways</h2>
+                <p>Choose a pathway to learn what it involves, what you may study next and where it could lead.</p>
+            </div>
+            <div class="explorer-toolbar"><label for="after10-search">Search Class 10 pathways or course
+                    examples</label><input id="after10-search" type="search"
+                    placeholder="Try: agriculture, COPA, painting, MPC…" autocomplete="off"></div>
+            <div class="path-grid" id="after10-list"></div>
+            <p class="notice">Important: The examples are a guide to areas students can explore. They are not a claim
+                that every course is available in every district or that every course admits students immediately after
+                Class 10. Check official eligibility and current availability.</p>
+        </section>
+        <section class="section soft-bg" id="after12">
+            <div class="wrap">
+                <div class="section-heading align-left">
+                    <p class="eyebrow">AFTER INTERMEDIATE · CLASS 12</p>
+                    <h2>Explore courses by interest area</h2>
+                    <p>Students from MPC, BiPC/BPC, MEC, CEC, HEC and vocational groups can explore these areas.
+                        Eligibility differs by course and institution.</p>
+                </div>
+                <div class="explorer-toolbar"><label for="after12-search">Search courses or categories after
+                        Intermediate</label><input id="after12-search" type="search"
+                        placeholder="Try: BCA, law, design, nursing…" autocomplete="off"></div>
+                <div class="category-grid" id="after12-list"></div>
+            </div>
+        </section>
+        <section class="section wrap">
+            <div class="reflection-box">
+                <p class="eyebrow">A SMALL REFLECTION ACTIVITY</p>
+                <h2>What would you like to explore?</h2>
+                <p>This is not a test and it will not assign you a career. Choose topics that make you curious. You can
+                    select more than one and change your choices at any time.</p>
+                <form id="interest-form">
+                    <fieldset>
+                        <legend>Pick one or more topics that interest you</legend>
+                        <div class="check-grid"><label><input type="checkbox" name="interest" value="solving problems">
+                                Solving problems and puzzles</label><label><input type="checkbox" name="interest"
+                                    value="helping people"> Helping people</label><label><input type="checkbox"
+                                    name="interest" value="building or making things"> Building or making
+                                things</label><label><input type="checkbox" name="interest"
+                                    value="nature and the environment"> Nature and the environment</label><label><input
+                                    type="checkbox" name="interest" value="business and money"> Business and
+                                money</label><label><input type="checkbox" name="interest"
+                                    value="art and communication"> Art and communication</label><label><input
+                                    type="checkbox" name="interest" value="performing and expressing"> Performing and
+                                expressing</label><label><input type="checkbox" name="interest"
+                                    value="computers and technology"> Computers and technology</label></div>
+                    </fieldset><button class="button primary" type="submit">Show me exploration ideas</button>
+                </form>
+                <div id="interest-result" class="result-panel" aria-live="polite" hidden></div>
+            </div>
+        </section>
+        <section class="section wrap" id="pathway-comparisons">
+            <div class="section-heading align-left">
+                <p class="eyebrow">MORE THAN ONE ROUTE</p>
+                <h2>Compare education pathways</h2>
+                <p>A career can have more than one entry route. Compare the qualification, time, cost, practical
+                    learning and future-study options before choosing.</p>
+            </div>
+            <div class="update-grid">
+                <article class="update-card">
+                    <h3>Academic vs vocational education</h3>
+                    <p>Academic routes usually emphasise broad subject knowledge and progression to higher study.
+                        Vocational routes combine general learning with occupation-focused practical skills. Both can
+                        lead to further education; check progression and recognition.</p>
+                </article>
+                <article class="update-card">
+                    <h3>Diploma vs degree</h3>
+                    <p>A diploma is usually a focused qualification with a duration and entry level set by its awarding
+                        body. A bachelor's degree is a higher-education qualification with its own subject depth and
+                        eligibility. Compare recognition, duration, fees and whether lateral entry is permitted.</p>
+                </article>
+                <article class="update-card">
+                    <h3>Integrated and dual-degree programmes</h3>
+                    <p>Integrated programmes combine stages of study into one structured course. Dual-degree programmes
+                        may award two qualifications under a defined institutional arrangement. Confirm the award,
+                        duration, exit rules and recognition in the prospectus.</p>
+                </article>
+                <article class="update-card">
+                    <h3>Changing stream or subject direction</h3>
+                    <p>Students may sometimes move to a different subject area, but not every later course accepts every
+                        stream. Check required Class 12 subjects, bridge requirements, entrance eligibility and
+                        institution rules before switching.</p>
+                </article>
+                <article class="update-card">
+                    <h3>Open schooling and distance education</h3>
+                    <p>Open schooling and recognised distance or online programmes can offer flexibility. Verify the
+                        board or institution, programme approval, mode-specific restrictions and whether the
+                        qualification is accepted for the next course or job.</p>
+                </article>
+                <article class="update-card">
+                    <h3>Study abroad</h3>
+                    <p>Compare country, institution recognition, entry subjects, language tests, total cost, visa rules,
+                        accommodation and scholarship conditions. Check official university and government immigration
+                        websites; beware of guaranteed-admission agents.</p>
+                </article>
+                <article class="update-card">
+                    <h3>Lateral entry</h3>
+                    <p>Some diploma or eligible prior-qualification holders may enter a later year of a degree programme
+                        through a notified lateral-entry route. It is course- and institution-specific, not automatic.
+                    </p>
+                </article>
+                <article class="update-card">
+                    <h3>Further education after graduation</h3>
+                    <p>Depending on the first degree, students may consider postgraduate study, professional
+                        qualifications, research, teacher education, specialist training or competitive recruitment
+                        examinations.</p>
+                </article>
+            </div>
+            <div class="section-heading align-left" style="margin-top:28px">
+                <p class="eyebrow">A SIMPLE ROUTE COMPARISON</p>
+                <h2>Questions to ask before deciding</h2>
+            </div>
+            <div class="tool-grid">
+                <article class="tool-card">
+                    <h3>Course and learning</h3>
+                    <ul>
+                        <li>What qualification will I receive?</li>
+                        <li>Which subjects and practical skills will I learn?</li>
+                        <li>Is the programme recognised and approved?</li>
+                        <li>Can I progress to higher study or change direction later?</li>
+                    </ul>
+                </article>
+                <article class="tool-card">
+                    <h3>Time, cost and access</h3>
+                    <ul>
+                        <li>How long will the course take, including internships?</li>
+                        <li>What are the tuition, travel, hostel and equipment costs?</li>
+                        <li>Are scholarships, fee reimbursement or loans available?</li>
+                        <li>Where are the institutions and what are the admission steps?</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        <section class="section soft-bg" id="student-support">
+            <div class="wrap">
+                <div class="section-heading align-left">
+                    <p class="eyebrow">STUDENT, PARENT AND TEACHER SUPPORT</p>
+                    <h2>Guidance and learning resources</h2>
+                    <p>Use these prompts to have informed conversations. A questionnaire or career interest activity is
+                        a starting point, not a test that decides a student's future.</p>
+                </div>
+                <div class="update-grid">
+                    <article class="update-card">
+                        <h3>Student guidance</h3>
+                        <p>Identify interests, strengths, preferred learning styles and values. Explore several options,
+                            speak with people in the field and compare real course requirements before deciding.</p>
+                    </article>
+                    <article class="update-card">
+                        <h3>Resources and learning</h3>
+                        <p>Use official syllabi, sample papers, textbooks, university prospectuses, skill-development
+                            resources and career guides. Prefer original government, board, university and regulator
+                            sources.</p>
+                    </article>
+                    <article class="update-card">
+                        <h3>Parent and teacher corner</h3>
+                        <p>Support students by listening without pressure, discussing affordability and access, checking
+                            information together and encouraging more than one suitable pathway.</p>
+                    </article>
+                    <article class="update-card">
+                        <h3>Frequently asked questions</h3>
+                        <details>
+                            <summary>Do I need to decide my career immediately?</summary>
+                            <p>No. Explore, compare and revisit choices as you learn more. Keep track of subject
+                                prerequisites for courses you may want later.</p>
+                        </details>
+                        <details>
+                            <summary>Can I change my stream?</summary>
+                            <p>Sometimes, but eligibility depends on the course and institution. Check required subjects
+                                and entrance rules before changing.</p>
+                        </details>
+                        <details>
+                            <summary>Is a diploma less valuable than a degree?</summary>
+                            <p>They serve different purposes and have different levels, outcomes and progression routes.
+                                Compare the specific qualification and recognition rather than assuming one is always
+                                better.</p>
+                        </details>
+                        <details>
+                            <summary>Are entrance exams required for every course?</summary>
+                            <p>No. Some admissions use entrance tests, others use merit, counselling, interviews or
+                                institution-specific selection.</p>
+                        </details>
+                    </article>
+                </div>
+                <p class="notice">BhavishyaMarg provides general awareness and guidance. It does not replace official
+                    prospectuses, qualified counselling or institution-specific advice.</p>
+            </div>
+        </section>
+        <section class="section soft-bg">
+            <div class="wrap small-wrap">
+                <h2>How to compare courses</h2>
+                <ol class="number-list">
+                    <li>Check the education level and subjects required.</li>
+                    <li>Compare duration, fees, location and course content.</li>
+                    <li>Check entrance examinations, application dates and selection rules.</li>
+                    <li>Look for recognised institutions and approved programmes.</li>
+                    <li>Discuss your options with trusted adults, teachers or qualified counsellors.</li>
+                    <li>Confirm details through official government and institution websites.</li>
+                </ol>
+                <p class="notice">BhavishyaMarg provides general education and career awareness. It does not guarantee
+                    admission, scholarships or jobs and does not replace professional counselling.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <div><img src="assets/bhavishyamarg-logo.webp" alt="BhavishyaMarg" class="footer-logo">
+                <p>A student-led educational and career-guidance initiative for Classes 9–12.</p>
+            </div>
+            <div class="footer-links"><a href="index.html">Home</a><a href="explore.html">Explore pathways</a><a
+                    href="programmes.html">Programmes</a><a href="about.html">About</a></div>
+            <p class="footer-note">Course availability, eligibility, duration, fees and admission dates can change.
+                Always confirm details through the relevant official authority or institution.</p>
+            <p class="copyright">© <span id="year"></span> BhavishyaMarg · A Pathway Towards Your Future.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
